@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Star Committee Evaluator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                black: '#0a0a0a',
+                dark: '#120f18',
+                purple: '#8b5cf6',
+                purpleDark: '#5b21b6',
+                accent: '#a78bfa',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+    <style>
+      @media print {
+        @page {
+          margin: 0;
+          size: auto;
+        }
+        body {
+          background: white !important;
+          color: black !important;
+        }
+        /* Hide scrollbars and UI elements during print */
+        .no-print {
+          display: none !important;
+        }
+        .print-container {
+          width: 100% !important;
+          height: 100% !important;
+          overflow: visible !important;
+          background: white !important;
+          color: black !important;
+          padding: 20px !important;
+          box-shadow: none !important;
+        }
+        /* Force borders to show in print */
+        .print-border {
+          border-color: #8b5cf6 !important;
+          border-width: 2px !important;
+        }
+        /* Invert text colors for print economy if needed, or keep branded */
+        .print-text-black {
+            color: black !important;
+        }
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0"
+  }
+}
+</script>
+</head>
+  <body class="bg-brand-black text-gray-200 h-screen overflow-hidden">
+    <div id="root" class="h-full"></div>
+  </body>
+</html>
